@@ -1,0 +1,1 @@
+Welkom op mijn wiki voor de repository Frontend-Apps. Hierin documenteer ik mijn onderzoek over bepaalde begrippen en houd ik een logboek bij over mijn werk van iedere dag. Gebruik de sidebar voor navigatie hiervan.
