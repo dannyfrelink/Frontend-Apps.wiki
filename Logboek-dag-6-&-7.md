@@ -99,3 +99,28 @@ export default WorldMap;
 ```
 
 ## Dinsdag 30-11
+
+Vandaag begin ik de dag met het proberen om mijn eerder gemaakte component _BarChart_ tevoorschijn te laten komen bij interactie op het component _WorldMap_. Hiervoor heb ik de onClick functie aangepast, zodat ik de waarde van de click meegeef als parameter aan een functie die ik ga schrijven in het component _App_. Binnen _App_ zorg maak ik de variabele aan met _useState_ en vervolgens geef ik de variabele de waarde, die ik in het component _WorldMap_ heb verzameld, mee binnen de functie. Tot slot zorg ik ervoor dat de BarChart aanpast afhankelijk van op welk continent er is geklikt door deze als value mee te geven aan mijn data.
+
+#### WorldMap
+```js
+function WorldMap({ onContinentChange }) {
+    function onClick(e) {
+        const continentId = e.currentTarget.dataset.continent
+        onContinentChange(continentId)
+    }
+    return ( ... )
+}
+```
+
+#### App
+```js
+const [currentId, setCurrentId] = useState(null);
+const onContinentChange = (id) => {
+  setCurrentId(id)
+}
+
+// BarChart aanroepen
+{json?.EU && currentId ? <BarChart data={json[currentId]} /> : null}
+```
+
