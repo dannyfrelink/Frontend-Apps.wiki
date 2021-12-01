@@ -124,3 +124,10 @@ const onContinentChange = (id) => {
 {json?.EU && currentId ? <BarChart data={json[currentId]} /> : null}
 ```
 
+Aangezien ik voorheen het gehele scherm tot mijn beschikking had om de barchart te tonen, was deze op vrij groot formaat. Nu wil ik de barchart als overlay tonen en heb ik dus minder ruimte tot mijn beschikking. Ik besluit dus te kijken hoe ik het beste mijn barchart kan verkleinen. Ik vind de attribute _viewBox_ waarmee je je SVG zou kunnen scalen. Echter kom ik er hierbij achter dat mijn barchart slechter leesbaar wordt als ik hem in zijn geheel verklein. Ik kies er hierom voor om te kijken of ik alleen de waardes kan gebruiken die boven het gemiddelde zijn. Hiervoor heb ik onderstaande code gebruikt, waarbij ik _highestValues_ op de plekken meegeef waar ik normaal gesproken mijn vorige data meegaf.
+
+```js
+const values = data.map(d => d.value)
+const average = Math.round(values.reduce((a, b) => a + b, 0) / (values.length + 100))
+const highestValues = data.filter((d) => d.value >= average)
+```
