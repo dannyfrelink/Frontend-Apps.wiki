@@ -79,4 +79,4 @@ function onMouseMove(d) {
 
 ## Donderdag 02-12
 
-Blur toevoegen, poging tot wereldkaart disabelen, README schrijven, Code comments toevoegen & deployen
+Blur toevoegen, poging tot wereldkaart disabelen, README schrijven, Code comments toevoegen, tekst toevoegen die zegt dat dit te hoogste values zijn (barchart) & deployen
