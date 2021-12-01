@@ -79,4 +79,4 @@ function onMouseMove(d) {
 
 ## Donderdag 02-12
 
-Blur toevoegen (poging tot wereldkaart disabelen
+Blur toevoegen (poging tot wereldkaart disabelen)
