@@ -81,16 +81,15 @@ function onMouseMove(d) {
 
 Vandaag begin ik met het schrijven van documentatie. Zo heb ik nog geen README geschreven voor mijn repository en besluit ik dus om dit eerst te doen. Ik gebruik hiervoor dezelfde layout als mijn vorige repo's en pas ik het concept en de wishlist aan. Vervolgens ga ik ook nog wat verder werken aan mijn Wiki. Zo zorg ik nog voor een bruikbare sidebar en zorg ik dat mijn bronnen APA geschreven zijn. Ook voeg ik nog een [evaluatie](https://github.com/dannyfrelink/Frontend-Apps/wiki/Evaluatie) toe aan mijn Wiki over hoe ik het de afgelopen weken zelf vond gaan.
 
-Vervolgens ga ik ook nog even wat kleine dingen aanpassen aan mijn code. Zo zorg ik nog voor wat extra code comments om mijn code wat leesbaarder te maken. Verder wil ik ook nog wat kleine dingen aan styling doen. Zo wil ik als je de overlay met barchart in het scherm hebt staan, ervoor zorgen dat de wereldkaart niet klikbaar is. Ik probeer ook de focus op de overlay te leggen door een _blur filter_ aan de wereldkaart toe te voegen.
+Vervolgens ga ik ook nog even wat kleine dingen aanpassen aan mijn code. Zo zorg ik nog voor wat extra code comments om mijn code wat leesbaarder te maken. Verder wil ik ook nog wat kleine dingen aan styling doen. Zo wil ik als je de overlay met barchart in het scherm hebt staan, ervoor zorgen dat de wereldkaart niet klikbaar is. Ik probeer ook de focus op de overlay te leggen door een _blur filter_ aan de wereldkaart toe te voegen. Dit heb ik allebei gedaan door onderstaande code in mijn eerder geschreven _onClick_ functie te schrijven.
 
-#### In onClick functie
 ```js
 d3.select('.worldmap')
-    .style('filter', 'blur(5px)');
+    .style('filter', 'blur(5px)')
+    .style('pointer-events', 'none');
 ```
 
-
+Tekst toevoegen die zegt dat dit te hoogste values zijn (barchart), barchart responsive maken
 
 Tot slot is onderdeel van de beoordeling om jouw gemaakte applicatie online te deployen. Dit heb ik ook al eerder in Blok Tech gedaan en heb hier destijds Heroku voor gebruikt. Ik kan me herinneren dat dit toen vrij moeizaam ging, aangezien het geheel toen ook gelinkt moest zijn aan een database. Nu is dit echter makkelijk en in het voorbeeld van Vincent zag ik hoe makkelijk Vercel te gebruiken was. Ik besloot dit ook te gebruiken en probeerde het te deployen. Ik liep wel tegen een kleine error aan, maar met een klein beetje hulp van Google kon ik een oplossing vinden. Na niet lang vastlopen is het uiteindelijk gelukt om [mijn applicatie](https://frontend-apps-lovat.vercel.app/) succesvol te deployen.
 
-poging tot wereldkaart disabelen, Code comments toevoegen, tekst toevoegen die zegt dat dit te hoogste values zijn (barchart)
