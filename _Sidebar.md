@@ -6,3 +6,6 @@
 
 ### 🔍 Onderzoek:
 * [Bronnen](https://github.com/dannyfrelink/Frontend-Apps/wiki/Bronnen)
+
+### Reflectie:
+* [Evaluatie](https://github.com/dannyfrelink/Frontend-Apps/wiki/Evaluatie)
