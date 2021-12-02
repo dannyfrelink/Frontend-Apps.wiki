@@ -4,8 +4,8 @@
 * [Logboek dag 6 & 7](https://github.com/dannyfrelink/Frontend-Apps/wiki/Logboek-dag-6-&-7)
 * [Logboek dag 8 & 9](https://github.com/dannyfrelink/Frontend-Apps/wiki/Logboek-dag-8-&-9)
 
-### 🪞 Reflectie:
-* [Evaluatie](https://github.com/dannyfrelink/Frontend-Apps/wiki/Evaluatie)
-
 ### 🔍 Onderzoek:
 * [Bronnen](https://github.com/dannyfrelink/Frontend-Apps/wiki/Bronnen)
+
+### 🪞 Reflectie:
+* [Evaluatie](https://github.com/dannyfrelink/Frontend-Apps/wiki/Evaluatie)
