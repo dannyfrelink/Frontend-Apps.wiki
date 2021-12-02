@@ -89,7 +89,30 @@ d3.select('.worldmap')
     .style('pointer-events', 'none');
 ```
 
-Tekst toevoegen die zegt dat dit te hoogste values zijn (barchart), barchart responsive maken, img aan README toevoegen
+Ik merk dat mijn overlay nog wat problemen ervaart op verschillende formaten, aangezien deze niet responsive is gemaakt. Ik besluit te gaan zoeken naar een manier hoe ik ervoor kan zorgen dat mijn SVG kleiner schaalt wanneer ik op een kleiner scherm mijn website laad. Ik had dit eerder al geprobeerd met _viewBox_, maar dit werkte niet zoals ik wilde. Deze keer kom ik wederom deze manier tegen, maar ik zie dat dit ook vaak gecombineerd wordt met de attribute _preserveAspectRatio_. Ik besluit het uit te proberen en tot mijn verbazing werkt dit direct.
+
+```js
+        <svg
+            viewBox="0 0 750 375"
+            preserveAspectRatio="xMidYMid meet"
+        >
+```
+
+Aangezien ik in mijn overlay voor nu alleen een barchart toon, zegt dit nog niet zoveel aan een buitenstaander. Vandaar dat ik nog een tekstje wilde toevoegen waarin ik aangeef dat dit de valuta's zijn met de hoogste waardes in het gekozen continent. Hiervoor moest ik mijn code wel iets omgooien, maar uiteindelijk maakte dit mijn oude code alleen maar netter. Ik geef de _<div>_ van zichzelf `display: none;` mee als styling en in de _onClick_ functie zet ik deze terug op `display: block;`
+
+#### App component
+```js
+<div className='barchart'>
+  {/* Creates anchor for close button overlay */}
+  <a href='/' class='close'></a>
+
+  {/* Title in the overlay */}
+  <h2>Currencies with the highest value in {currentId} </h2>
+
+  {/* Shows BarChart if json and currentId is loaded */}
+  {json && currentId ? <BarChart data={json[currentId]} /> : null}
+</div>
+```
 
 Tot slot is onderdeel van de beoordeling om jouw gemaakte applicatie online te deployen. Dit heb ik ook al eerder in Blok Tech gedaan en heb hier destijds Heroku voor gebruikt. Ik kan me herinneren dat dit toen vrij moeizaam ging, aangezien het geheel toen ook gelinkt moest zijn aan een database. Nu is dit echter makkelijk en in het voorbeeld van Vincent zag ik hoe makkelijk Vercel te gebruiken was. Ik besloot dit ook te gebruiken en probeerde het te deployen. Ik liep wel tegen een kleine error aan, maar met een klein beetje hulp van Google kon ik een oplossing vinden. Na niet lang vastlopen is het uiteindelijk gelukt om [mijn applicatie](https://frontend-apps-lovat.vercel.app/) succesvol te deployen.
 
