@@ -1,1 +1,5 @@
-jsldfj
+Na afloop van de afgelopen twee weken heb ik mijzelf de vraag gesteld: _Hoe vind je zelf dat het is gegaan?_. Hoe meer ik over deze vraag ga nadenken, hoe meer tevreden ik wordt met het eindresultaat. Aangezien we voor Frontend-Data al een visualisatie hadden geschreven met D3, was het makkelijk om op gang te komen.
+
+De eerste week stond in het teken van uitvogelen hoe REACT precies werkt en het omzetten van mijn eerder geschreven code naar een REACT component. Hiervoor heb ik redelijk wat hulp gehad, aangezien ik nog geen voorkennis van REACT had. Het viel mij mee hoe lang ik hierover deed en had na week 1 mijn eerder gemaakte barchart weer op mijn scherm.
+
+Met nog een week te gaan, ging ik kijken naar wat ik nog meer zou kunnen maken in deze tijd. Ik wilde in één van de eerdere vakken al iets proberen met een geo visualisatie en vond dit nu een goed moment om dat te proberen. Ik vroeg aan Angelo wat een goeie manier is om te beginnen aan zo'n concept en hij kon mij een beetje op weg helpen. Vervolgens verliep alles steeds soepeler dan ik had verwacht. Het ging zo soepel dat ik zelfs nog tijd had om mij op de details te focussen. Deze tijd heb ik voornamelijk besteed aan de styling van mijn visualisaties. Al met al ben ik dus erg tevreden met het eindresultaat.
