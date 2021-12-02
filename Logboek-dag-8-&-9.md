@@ -98,7 +98,7 @@ Ik merk dat mijn overlay nog wat problemen ervaart op verschillende formaten, aa
         >
 ```
 
-Aangezien ik in mijn overlay voor nu alleen een barchart toon, zegt dit nog niet zoveel aan een buitenstaander. Vandaar dat ik nog een tekstje wilde toevoegen waarin ik aangeef dat dit de valuta's zijn met de hoogste waardes in het gekozen continent. Hiervoor moest ik mijn code wel iets omgooien, maar uiteindelijk maakte dit mijn oude code alleen maar netter. Ik geef de _<div>_ van zichzelf `display: none;` mee als styling en in de _onClick_ functie zet ik deze terug op `display: block;`
+Aangezien ik in mijn overlay voor nu alleen een barchart toon, zegt dit nog niet zoveel aan een buitenstaander. Vandaar dat ik nog een tekstje wilde toevoegen waarin ik aangeef dat dit de valuta's zijn met de hoogste waardes in het gekozen continent. Hiervoor moest ik mijn code wel iets omgooien, maar uiteindelijk maakte dit mijn oude code alleen maar netter. Ik geef de _div_ van zichzelf `display: none;` mee als styling en in de _onClick_ functie zet ik deze terug op `display: block;`
 
 #### App component
 ```js
