@@ -89,7 +89,7 @@ d3.select('.worldmap')
     .style('pointer-events', 'none');
 ```
 
-Tekst toevoegen die zegt dat dit te hoogste values zijn (barchart), barchart responsive maken
+Tekst toevoegen die zegt dat dit te hoogste values zijn (barchart), barchart responsive maken, img aan README toevoegen
 
 Tot slot is onderdeel van de beoordeling om jouw gemaakte applicatie online te deployen. Dit heb ik ook al eerder in Blok Tech gedaan en heb hier destijds Heroku voor gebruikt. Ik kan me herinneren dat dit toen vrij moeizaam ging, aangezien het geheel toen ook gelinkt moest zijn aan een database. Nu is dit echter makkelijk en in het voorbeeld van Vincent zag ik hoe makkelijk Vercel te gebruiken was. Ik besloot dit ook te gebruiken en probeerde het te deployen. Ik liep wel tegen een kleine error aan, maar met een klein beetje hulp van Google kon ik een oplossing vinden. Na niet lang vastlopen is het uiteindelijk gelukt om [mijn applicatie](https://frontend-apps-lovat.vercel.app/) succesvol te deployen.
 
